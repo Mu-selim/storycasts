@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "title": "StoryCasts",
+    "description": "Stories you can hear.",
+    "author": "Muhammad Selim"
+  },
+  "locale": {
+    "title": "Locale Switcher",
+    "ar": "Arabic",
+    "en": "English"
+  },
+  "search": {
+    "placeholder": "Search stories, episodes, tags..."
+  },
+  "toggle_theme": "Toggle theme",
+  "dark": "Dark",
+  "light": "Light",
+  "system": "System",
+  "all": "All",
+  "single": "Single",
+  "series": "Series",
+  "play": "Play",
+  "now_playing": "Now Playing",
+  "pause": "Pause",
+  "episodes": "Episodes",
+  "mins": "mins",
+  "reset": "Reset"
+}
