@@ -1,36 +1,23 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+## StoryCasts
 
-## Getting Started
+### Desktop
 
-First, run the development server:
+| Dark - English | Light - Arabic |
+| -------------- | -------------- |
+| <img width="1277" height="908" alt="Screenshot 2025-08-17 at 10 41 06 PM" src="https://github.com/user-attachments/assets/4da0b058-4fb1-4ae5-87ae-a06a4ce081ec" /> | <img width="1283" height="907" alt="Screenshot 2025-08-17 at 10 42 24 PM" src="https://github.com/user-attachments/assets/a9afd645-35a3-488c-8bb0-8c21538ba4fd" /> |
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+### IOS
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+| Dark - English | Light - Arabic |
+| -------------- | -------------- |
+| <img width="1206" height="2622" alt="Simulator Screenshot - iPhone 16 Pro - 2025-08-17 at 22 38 29" src="https://github.com/user-attachments/assets/45b45fdf-d4b0-49d0-a3e7-36f393993026" /> | <img width="1206" height="2622" alt="Simulator Screenshot - iPhone 16 Pro - 2025-08-17 at 22 39 35" src="https://github.com/user-attachments/assets/2f79d6c9-cf8a-4221-8700-c6efc2b04d8a" /> |
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Tablet
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Dark | Light |
+| -------------- | -------------- |
+| <img width="2208" height="1840" alt="Screenshot_1755459286" src="https://github.com/user-attachments/assets/541efec5-4fd9-4b56-882c-78e88b1241dc" /> | <img width="2208" height="1840" alt="Screenshot_1755459363" src="https://github.com/user-attachments/assets/e12b6edb-95e6-461d-ac8c-1f2b80267ac2" /> |
 
-## Learn More
+### Android
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+<img width="360" height="800" alt="Screenshot_1755459418" src="https://github.com/user-attachments/assets/4faea185-b378-450a-a051-8b02514f3167" />
